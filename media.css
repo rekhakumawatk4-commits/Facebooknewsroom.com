@@ -1,0 +1,231 @@
+@media only screen and (min-width:200px) and (max-width:575px) {
+    .headerright {
+        transform: scale(0);
+    }
+
+    .banner {
+        background-image: url(imgs/hero-bg.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        margin-bottom: 20px;
+    }
+
+    .bannermid {
+        flex-direction: column;
+        padding: 30px 15px;
+    }
+
+    .bannerleft {
+        text-align: center;
+    }
+
+    .packshift {
+        width: 160px;
+        padding: 6px;
+        margin: 10px auto;
+    }
+
+    .packshift>span {
+        font-size: 14px;
+        letter-spacing: 4px;
+    }
+
+    .bannerleft>nav>h1 {
+        font-size: 32px;
+        font-weight: 600;
+        line-height: 45px;
+        margin-bottom: 10px;
+    }
+
+    .bannerleft>figure {
+        margin-bottom: 20px;
+    }
+
+    .bannerleft>figure>img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .formhead>h2 {
+        font-size: 16px;
+    }
+
+    .bannerform>form {
+        width: 100%;
+        padding: 20px 25px 10px 25px;
+    }
+
+    .news {
+        margin-bottom: 20px;
+    }
+
+    .newsmid {
+        padding: 0px 30px;
+    }
+
+    .newsmid>h2,
+    .twowheelershift>h2,
+    .tablecontent>h2 ,
+    .clientsmid>h2 {
+        font-size: 25px;
+    }
+
+    .newschannels>figure {
+        flex-basis: 45%;
+        margin-bottom: 10px;
+    }
+
+    .Videos {
+        flex-direction: column;
+        margin: 15px 0px 0px 0px;
+    }
+
+    .packingvideosmid {
+        padding: 0px 25px;
+    }
+
+
+    .videoleft>iframe {
+        height: 164px;
+    }
+
+    .packingvideos {
+        margin-bottom: 30px;
+    }
+
+    .packingvideosmid>h3,
+    .carshift>h3 {
+        font-size: 22px;
+        margin: 25px 0px 0px 0px;
+    }
+
+    .videoright {
+        flex-direction: column;
+    }
+
+    .carshift {
+        padding: 8px 0px 20px 0px;
+    }
+
+    .cars,
+    .twowheelers {
+        flex-direction: column;
+    }
+
+    .caritems>iframe,
+    .twowheeleritems>iframe {
+        height: 170px;
+    }
+
+    .twowheelershift {
+        padding: 15px 0px 15px 0px;
+    }
+
+    .whychoose {
+        width: 100%;
+        background-image: url(imgs/gradient-bg.png);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .tablecontent {
+        margin: 0px auto;
+    }
+
+    .servicecontent {
+        flex-direction: column;
+    }
+
+    .whychoosemid {
+        padding: 30px 20px;
+    }
+
+    .tablecontent>table>thead>tr>th {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .tablecontent>table>tbody>tr>td {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .services {
+        margin-top: 30px;
+    }
+
+    .services>p {
+        margin-bottom: 10px;
+    }
+
+    .services>h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .serviceitems>nav {
+        padding: 10px;
+    }
+
+    .serviceitems>nav>p {
+        font-size: 15px;
+    }
+
+    .achievementsmid {
+        padding: 20px;
+    }
+
+    .achievementscontent {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .achievementsmid>h3 {
+        font-size: 22px;
+        line-height: 25px;
+    }
+
+    .achievementsitem {
+        width: 45%;
+        padding: 35px 0px;
+    }
+
+    .achievementsitem>nav>h1 {
+        font-size: 35px;
+        margin-bottom: 8px;
+    }
+    .testimonialscontent{
+        flex-direction: column;
+        padding: 0px;
+        gap: 18px;
+    }
+    .testimonialscontent>iframe {
+    height: 190px;
+}
+    .testimonialsmid {
+    padding: 20px 30px;
+}
+.testimonialsmid>h3 {
+    margin: 20px 0px 0px 0px;
+}
+.clientsmid {
+    padding: 50px;
+}
+.clientscontent{
+    flex-direction: column;
+    margin-top: 18px;
+}
+.clientscontent>figure:nth-child(2),
+.clientscontent>figure:nth-child(3),
+.clientscontent>figure:nth-child(4),
+.clientscontent>figure:nth-child(5){
+    display: none;
+}
+.footermid{
+    padding: 30px;
+    flex-direction: column;
+}
+
+}
